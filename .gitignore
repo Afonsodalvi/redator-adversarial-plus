@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Evidência e dados de cliente NUNCA sobem para o repositório
+evidence/log.jsonl
+casos/
+clientes/
+autos/
+*.local.*
+
+# Saídas de trabalho
+saidas/
+*.skill
+dist/
