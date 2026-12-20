@@ -13,6 +13,7 @@ Scripts próprios, em Python e só com a biblioteca padrão; a skill deixa de de
 - Relatório mais curto: a auditoria lista só o que não conferiu e informa o total; nova rota "revisão rápida"
 - Severidade: tese contrária a precedente qualificado sem distinção passa a ser 🔴
 - 56 testes automáticos, com dados fictícios e rede simulada; integração contínua no GitHub Actions
+- README completo: como a skill funciona, exemplos de saída dos scripts, origem, método e resultado dos testes, tabela do que mudou
 
 Limites conhecidos: chamadas reais às fontes não foram exercitadas no ambiente de desenvolvimento (rode `autoteste`); a v2.0 ainda não passou por novo teste cego.
 
