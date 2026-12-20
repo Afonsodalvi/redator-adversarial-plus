@@ -531,7 +531,7 @@ redator-adversarial-plus/
 python3 -m unittest discover -s tests -t . -v
 ```
 
-- **56 testes**, sem rede e sem dependências; rodam a cada push no GitHub Actions (Python 3.9 e 3.12).
+- **56 testes**, sem rede e sem dependências; rodam a cada push no GitHub Actions (Python 3.9 e 3.13); foram conferidos também em 3.10 e 3.12.
 - A rede é **simulada** com arquivos de `tests/fixtures` que reproduzem o formato das fontes oficiais — com **dados inventados** (processos, ministros e ementas fictícios).
 - Cobrem: dígito verificador da numeração única do CNJ e mapeamento para o tribunal; bloqueio de endereços fora da lista; respostas do DataJud (encontrado, vazio, chave recusada); pesquisa no STJ (ordem por força e data, acentos, filtros, cache, falha de rede); temas (alertas, CSV com vírgula ou ponto e vírgula, UTF-8 ou Latin-1, arquivo de dicionário com o mesmo nome); conferência de citações (literal, quase literal, inexistente, reticências, DOCX, cabeçalho de PDF, abreviaturas); prazos (feriados, Páscoa, recesso, Carnaval, dias corridos); integridade do log.
 

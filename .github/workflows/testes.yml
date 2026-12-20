@@ -6,12 +6,13 @@ jobs:
   unittest:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        python: ["3.9", "3.12"]
+        # a versão mínima suportada e a mais nova; o uv baixa o Python pedido em qualquer servidor
+        python: ["3.9", "3.13"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python }}
+      - uses: actions/checkout@v5
+      - name: Instalar o uv
+        run: pipx install uv
       - name: Testes (sem rede e sem dependências)
-        run: python -m unittest discover -s tests -t . -v
+        run: uv run --no-project --python ${{ matrix.python }} -- python -B -m unittest discover -s tests -t . -v
